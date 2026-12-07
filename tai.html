@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tải Quac Quac</title>
+<meta name="description" content="Con chạm hình, app đọc trọn câu. Tải miễn phí.">
+<style>
+body{margin:0;background:#faf3dd;color:#33291a;font:17px/1.5 -apple-system,system-ui,Roboto,sans-serif;text-align:center}
+main{max-width:420px;margin:0 auto;padding:36px 22px;display:flex;flex-direction:column}
+img{width:112px;height:112px;border-radius:26px;margin:0 auto}
+h1{margin:14px 0 4px;font-size:30px;color:#7a5a12}
+a.store{display:block;margin-top:14px;padding:16px;border-radius:14px;background:#2f6f55;color:#fff;font-weight:700;text-decoration:none}
+small{margin-top:22px;color:#6d6049}
+small a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+<img src="quac-icon.png" alt="Quac Quac">
+<h1>Quac Quac</h1>
+<p>Con chạm hình, app đọc trọn câu.<br>"Con muốn ăn cơm." "Con muốn uống nước."</p>
+<a class="store" id="play" href="https://play.google.com/store/apps/details?id=com.utrendtek.quacquac">Tải trên Google Play (Android)</a>
+<a class="store" id="apple" href="https://apps.apple.com/vn/app/quac-quac/id6811136016">Tải trên App Store (iPhone, iPad)</a>
+<p>Tải miễn phí. "Con biết" và "Con muốn" dùng miễn phí, không giới hạn thời gian. Mở "Con cảm thấy" và "Con quan sát" bằng một lần trả. Không thuê bao, không quảng cáo.</p>
+<small><a href="./#vi">Quyền riêng tư</a> · <a href="support.html">Hỗ trợ</a></small>
+</main>
+<script>
+if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
+  var a = document.getElementById('apple'), p = document.getElementById('play');
+  p.parentNode.insertBefore(a, p);
+}
+</script>
+</body>
+</html>
